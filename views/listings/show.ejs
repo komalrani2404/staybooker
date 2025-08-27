@@ -17,7 +17,11 @@
 <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 
 <!-- Payment Button -->
-<button id="payBtn" class="btn btn-primary">Pay ₹<%=listing.price %></button>
+<!-- <button id="payBtn" class="btn btn-primary">Pay ₹<%=listing.price %></button> -->
+<a href="https://razorpay.me/@komalrani3492" target="_blank" class="btn btn-primary">
+  Pay ₹<%=listing.price %>
+</a>
+
 
 <script>
     document.getElementById('payBtn').onclick = async function () {

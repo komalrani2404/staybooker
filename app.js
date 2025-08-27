@@ -98,12 +98,16 @@ app.use((req,res,next)=>{
 })
 
 
-app.get("/",(req,res)=>{ 
-    res.send("hi ,i am root");
+// app.get("/",(req,res)=>{ 
+    // res.send("hi ,i am root");
+    // res.render("/listings");
+// });
+app.get("/", (req, res) => {
+    res.redirect("/listings");
 });
 
 
-
+// app.use("/",listingRouter);
 app.use("/listings",listingRouter);
 
 app.use("/listings/:id/reviews",reviewRouter);
